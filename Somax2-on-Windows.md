@@ -1,6 +1,4 @@
-# Installing Somax on Windows 10
-
-Somax 2 is currently only supported on MacOS. It is however possible to install it with almost full functionality on Windows through the following steps:
+Somax 2 is currently only supported on MacOS. It is however possible to install it with almost full functionality on Windows 10 through the following steps:
 
 
 
