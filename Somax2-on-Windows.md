@@ -8,22 +8,21 @@ Somax 2 is currently only supported on MacOS. It is however possible to install 
 
 Install Python 3.9 following the instructions [here](https://realpython.com/installing-python/#how-to-install-python-on-windows). Either of the alternatives work but installing it through the Microsoft Store is most likely the easiest alternative. Make sure that you select version 3.9.
 
-If you already have python 3.9 installed or if you prefer to use your own environment (conda, etc.), this step can be ignored / adapted accordingly
+If you already have python 3.9 installed or if you prefer to use your own environment (conda, etc.), this step can be ignored / adapted accordingly.
 
 
 
 ## 2. Installing the Somax Python Library
 
 * Open the «Windows Powershell» application (or «Command Prompt»)
-* Run `python3 --version` and make sure that it prints `Python 3.9(.X)`
-
+* Run `python3 --version` and make sure that it prints 3.9
 * Install the Somax library through `pip3 install somax`
 
 
 
 ## 3. Installing Max 8
 
-If you already have Max 8, you can ignore this step
+(If you already have Max 8, you can ignore this step)
 
 * Download and install Max 8 from [here](https://cycling74.com/downloads). Unless you've purchased a Max license, Max 8 will run as a trial but this will be sufficient to run Somax
 * Open the Max 8 application. By default, this should create a directory `C:\Users\<your_username>\Document\Max 8`
