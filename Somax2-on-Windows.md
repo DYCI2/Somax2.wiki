@@ -39,7 +39,7 @@ If you already have Max 8, you can ignore this step
     * Download the [Somax package for windows](https://github.com/DYCI2/Somax2/blob/dev-windows/Somax2.zip)
     * Install it by unzipping the `Somax2` folder and placing it in `C:\Users\<your_username>\Document\Max 8\Packages`
 
-Note! For both of these, make sure that the content of the folders are placed direct
+Note! For both of these packages, it's incredibly important that the `Somax2` and `MaxSoundBox` folders are located directly in the `Packages` folder and not in a subfolder (e.g., that the path to the `somax2.maxpat` is `Packages\Somax2\somax2.maxpat` and not ~~`Packages\Somax2\Somax2\somax2.maxpat`~~)
 
 
 
