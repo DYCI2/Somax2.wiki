@@ -1,3 +1,5 @@
+**Note: These instructions are not up to date as of the release of Somax 2.4.0. No pip packages have been released since version 2.3.2 (labelled 0.1.2 in PyPI), so the instructions under step 2 are no longer valid. It's still possible to run the python code directly from the github repository.**
+
 Somax 2 is currently only supported on MacOS. It is however possible to install it with almost full functionality on Windows 10 through the following steps:
 
 
